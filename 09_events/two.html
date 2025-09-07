@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>chao or code</h1>
+    <button id="stop">Stop</button>
+    <button id="start">Start</button>
+</body>
+<script>
+    const sayAnkit=function(){
+        console.log("Ankit");
+    }
+    setTimeout(sayAnkit,2000);
+    // can we change the h1 yes ....
+    // document.querySelector('h1').innerHTML="best js series"
+    const changeText=function(){
+        document.querySelector('h1').innerHTML="best javascript syllabus"
+    }
+    const changeme=setTimeout(changeText,2000);
+    
+
+    // to remove settimeout we have another type to remove i.e
+    //clearTimeout(changeme)
+
+    document.querySelector('#stop').addEventListener('click',function(){
+        clearTimeout(changeme)
+        console.log("Stopped")
+    })
+
+
+
+
+
+
+    //setInterval :- itne time ke badd barr barr kam krega 
+</script>
+</html>

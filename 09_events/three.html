@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>chai or javascript</h1>
+    <button id="stop">Stop</button>
+    <button id="start">Start</button>
+</body>
+<script>
+    // setInterval(function(){
+    //     console.log("Hitesh", Date.now());
+    // },1000)
+//     const sayDate=function(str){
+//         console.log(str,Date.now());
+//     }
+//  let intervalId=setInterval(sayDate,1000,"hi")
+//  document.querySelector("#stop").addEventListener("click",function(){
+//     clearInterval(intervalId)
+//     console.log("finally stopped")
+//  })
+// document.querySelector("#start").addEventListener("click",function(){
+//    if(intervalId){
+//     intervalId=setInterval(sayDate,1000,"ankit")
+//     console.log("start");
+//    }
+  
+   
+//  })
+
+  const sayDate=function(str){
+    console.log(str,Date.now());
+  }
+  let intervalId= setInterval(sayDate,1000,"ankit");
+
+  document.querySelector("#stop").addEventListener("click", function(){
+    console.log("finally bomb difused");
+    clearInterval(intervalId);
+    
+  })
+  document.querySelector("#start").addEventListener("click", function(){
+     
+    intervalId=setInterval(sayDate,1000,"its a joke everytime you clicked in diffused the bomb time will decrese ")
+   console.log("start")
+  })
+
+ /* so basically what is jappening j=here is thst we want to make sure ehenever o will click on the stop button it will stop the execution og ==f the coe and same if i clicked for the start button it will start automatically for the new sours=ce  */
+
+
+</script>
+</html>

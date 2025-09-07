@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body style="background-color: #212121; color :white ;text-align: center;">
+    <h1>Github profile info</h1>
+    <div id="profile"></div>
+</body>
+<script>
+    const requestUrl ='https://api.github.com/users/Ankit9997verma'
+    //xml requet e thriugh past mainuse hoti thi , ajax related              
+   const xhr= new XMLHttpRequest();
+   // open hi request ko bhejt hau 
+
+   
+   xhr.open('GET',requestUrl )
+   xhr.onreadystatechange= function(){
+    console.log(xhr.readyState);
+    if(xhr.readyState===4){
+        // whenecer i am taking about the current context i need to use this 
+        const data = JSON.parse(this.responseText);
+        // console.log(typeof data);
+        // console.log(data.followers);
+
+        const profileDiv=document.getElementById("profile");
+        const img=document.createElement("img");
+        img.src=data.avatar_url;
+
+        const followers=document.createElement("p");
+        followers.textContent=`followers:- ${data.followers}`;
+
+        profileDiv.appendChild(img);
+        profileDiv.appendChild(followers)
+        
+    }
+   }
+// console.log("Here");
+// console.log(xhr.readyState);
+   xhr.send();
+</script>
+</html>
+
+
+<!-- asli javascript main bass normal hi use hota asli runtime implementation ke liye v8 engine use hua hai ...joki c++ main klikha hai -> 

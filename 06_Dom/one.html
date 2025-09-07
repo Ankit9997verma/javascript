@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    
+    <title>DOM learning</title>
+    <style>
+        .bg-black{
+            background-color: #212121;
+            color: #fff;
+        }
+    </style>
+</head>
+<body class="bg-black">
+    <div >
+        <h1  id="title" class="heading">DOM learning on Chai aur code <span style="display: none;">test text</span></h1>
+        <h2>Lorem ipsum dolor sit.</h2>
+        <h2>Lorem ipsum dolor sit.</h2>
+        <h2>Lorem ipsum dolor sit.</h2>
+        <p>Lorem ipsum dolor sit amet.</p>
+        <input type="password" name="" id="">
+
+        <ul>
+            <li class="list-item">one</li>
+            <li class="list-item">two</li>
+            <li class="list-item">three</li>
+            <li class="list-item">four</li>
+        </ul>
+    </div>
+</body>
+</html>
+
+<!-- ocument.getElementById('title').classname
+undefined
+document.getElementById('title').className
+'heading'
+document.getElementById('title').setAttribute('class','test')
+undefined
+title.innerHTML
+'DOM learning on Chai aur code <span style="display: none;">test text</span>'
+title.text
+undefined
+title.textContent
+'DOM learning on Chai aur code test text'
+title.innerText
+'DOM learning on Chai aur code'
+ -->
+<!-- Node list and html collections are t=not the purely array so we csnt use all the array property like map etc  -->
+
+
+<!-- ocument.querySelector('h1')
+<h1 id=​"title" class=​"heading">​"DOM learning on Chai aur code "<span style=​"display:​ none;​">​test text​</span>​</h1>​
+document.querySelectorAll('h1')
+NodeList [h1#title.heading]0: h1#title.headinglength: 1[[Prototype]]: NodeList
+document.querySelectorAll('h2')
+NodeList(3) [h2, h2, h2]0: h21: h22: h2length: 3[[Prototype]]: NodeList
+document.querySelectorAll('#title')
+NodeList [h1#title.heading]
+document.querySelector('#title')
+<h1 id=​"title" class=​"heading">​"DOM learning on Chai aur code "<span style=​"display:​ none;​">​test text​</span>​</h1>​
+document.querySelect ('input[type="password"]')
+VM1439:1 Uncaught TypeError: document.querySelect is not a function
+    at <anonymous>:1:10
+(anonymous) @ VM1439:1Understand this error
+document.querySelect('input[type="password"]')
+VM1451:1 Uncaught TypeError: document.querySelect is not a function
+    at <anonymous>:1:10
+(anonymous) @ VM1451:1Understand this error
+document.querySelector('input[type="password"]')
+<input type=​"password" name id>​
+document.querySelector('ul')
+<ul>​<li class=​"list-item">​::marker​"one"</li>​<li class=​"list-item">​::marker​"two"</li>​<li class=​"list-item">​::marker​"three"</li>​<li class=​"list-item">​::marker​"four"</li>​</ul>​
+const myul=document.querySelector('ul')
+undefined
+myul.query
+undefined
+myul.queryselector('li')
+VM1847:1 Uncaught TypeError: myul.queryselector is not a function
+    at <anonymous>:1:6
+(anonymous) @ VM1847:1Understand this error
+myul.queryselector('li')
+VM1885:1 Uncaught TypeError: myul.queryselector is not a function
+    at <anonymous>:1:6
+(anonymous) @ VM1885:1Understand this error
+myul
+<ul>​<li class=​"list-item">​::marker​"one"</li>​<li class=​"list-item">​…​</li>​<li class=​"list-item">​…​</li>​<li class=​"list-item">​…​</li>​</ul>​
+myul.querySelector('li')
+<li class=​"list-item">​…​</li>​
+const turngreen= myul.qu
+undefined
+const turngreen= myul.querySelector('li')
+undefined
+turn
+VM2230:1 Uncaught ReferenceError: turn is not defined
+    at <anonymous>:1:1
+(anonymous) @ VM2230:1Understand this error
+turngreen.style.backgroundColor='green'
+'green'
+turngreen.style.padding='100px'
+'100px'
+turngreen.style.padding='10px'
+'10px'
+turngrren.innerText
+VM2441:1 Uncaught ReferenceError: turngrren is not defined
+    at <anonymous>:1:1
+(anonymous) @ VM2441:1Understand this error
+turngrren.innerText
+VM2501:1 Uncaught ReferenceError: turngrren is not defined
+    at <anonymous>:1:1
+(anonymous) @ VM2501:1Understand this error
+turngreen.innerText
+'one'
+turngreen.innerText='five'
+'five'
+document.querySelectorAll('li')
+NodeList(4) [li.list-item, li.list-item, li.list-item, li.list-item]0: li.list-item1: li.list-item2: li.list-item3: li.list-itemlength: 4[[Prototype]]: NodeListentries: ƒ entries()forEach: ƒ forEach()item: ƒ item()keys: ƒ keys()length: (...)values: ƒ values()constructor: ƒ NodeList()Symbol(Symbol.iterator): ƒ values()Symbol(Symbol.toStringTag): "NodeList"get length: ƒ length()[[Prototype]]: Object
+const templilist=document.querySelectorAll('li')
+undefined
+templist
+VM2919:1 Uncaught ReferenceError: templist is not defined
+    at <anonymous>:1:1
+(anonymous) @ VM2919:1Understand this error
+templilist
+NodeList(4) [li.list-item, li.list-item, li.list-item, li.list-item]0: li.list-item1: li.list-item2: li.list-item3: li.list-itemlength: 4[[Prototype]]: NodeList
+const myarr=[1,3,4,5]
+undefined
+myarr
+(4) [1, 3, 4, 5]0: 11: 32: 43: 5length: 4[[Prototype]]: Array(0)at: ƒ at()concat: ƒ concat()constructor: ƒ Array()copyWithin: ƒ copyWithin()entries: ƒ entries()every: ƒ every()fill: ƒ fill()filter: ƒ filter()find: ƒ find()findIndex: ƒ findIndex()findLast: ƒ findLast()findLastIndex: ƒ findLastIndex()flat: ƒ flat()flatMap: ƒ flatMap()forEach: ƒ forEach()includes: ƒ includes()indexOf: ƒ indexOf()join: ƒ join()keys: ƒ keys()lastIndexOf: ƒ lastIndexOf()length: 0map: ƒ map()pop: ƒ pop()push: ƒ push()reduce: ƒ reduce()reduceRight: ƒ reduceRight()reverse: ƒ reverse()shift: ƒ shift()slice: ƒ slice()some: ƒ some()sort: ƒ sort()splice: ƒ splice()toLocaleString: ƒ toLocaleString()toReversed: ƒ toReversed()toSorted: ƒ toSorted()toSpliced: ƒ toSpliced()toString: ƒ toString()unshift: ƒ unshift()values: ƒ values()with: ƒ with()Symbol(Symbol.iterator): ƒ values()Symbol(Symbol.unscopables): {at: true, copyWithin: true, entries: true, fill: true, find: true, …}[[Prototype]]: Object
+templilist.style.color='green'
+VM3151:1 Uncaught TypeError: Cannot set properties of undefined (setting 'color')
+    at <anonymous>:1:23
+(anonymous) @ VM3151:1Understand this error
+templilist[0].style.color='green'
+'green'
+templilist[1].style.color='green'
+'green'
+const myh1= document.querySelector('h1')
+undefined
+myh1
+<h1 id=​"title" class=​"heading">​"DOM learning on Chai aur code "<span style=​"display:​ none;​">​test text​</span>​</h1>​
+myh1.style.color='green'
+'green'
+const myh1= document.querySelectorAll('h1')
+undefined
+myh1
+NodeList [h1#title.heading]0: h1#title.headinglength: 1[[Prototype]]: NodeList
+myh1[0].style.color='green'
+'green'
+*******************************************************************************************************************************
+templilist.forEach( function(l) {} )
+undefined
+templilist.forEach( function(l) {} )
+})
+VM3786:2 Uncaught SyntaxError: Unexpected token '}'Understand this error
+templilist.forEach( function(l) {
+    l.style.backgroundColor='green'
+} )-->
+    
+    
